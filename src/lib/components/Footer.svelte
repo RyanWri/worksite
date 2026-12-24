@@ -10,16 +10,7 @@
       icon: "mdi:linkedin",
       label: "LinkedIn",
     },
-    {
-      href: "https://discordapp.com/users/1119880721289453639",
-      icon: "mdi:discord",
-      label: "Discord",
-    },
-    {
-      href: "https://www.facebook.com/rrwright46/",
-      icon: "mdi:facebook",
-      label: "Facebook",
-    },
+    { href: "https://medium.com/@rrwdev", icon: "mdi:medium", label: "Medium" },
   ];
 </script>
 
