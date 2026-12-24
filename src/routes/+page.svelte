@@ -3,6 +3,7 @@
   import { reveal } from "$lib/actions/reveal.js";
 
   export let data;
+  const siteUrl = "https://ran-wright.vercel.app";
   const about = data.about;
   const clients = data.clients;
 
@@ -12,16 +13,23 @@
 </script>
 
 <svelte:head>
+  <!-- The only source of these tags: defaults in app.html would duplicate them. -->
   <title>{about.name} - {about.profession}</title>
   <meta name="description" content={about.description} />
+  <link rel="canonical" href="{siteUrl}/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{siteUrl}/" />
+  <meta property="og:title" content="{about.name} - {about.profession}" />
+  <meta property="og:description" content={about.description} />
+  <meta property="og:image" content="{siteUrl}/images/me.webp" />
+  <!-- "summary" suits a square headshot; X falls back to the og:* values. -->
+  <meta name="twitter:card" content="summary" />
 </svelte:head>
 
 <!-- Hero -->
 <section class="container py-16 sm:py-20 md:py-28">
-  <div
-    class="flex flex-col-reverse items-center gap-10 md:flex-row md:gap-16"
-    use:reveal
-  >
+  <!-- No reveal here: it would hide the prerendered hero just to fade it back in. -->
+  <div class="flex flex-col-reverse items-center gap-10 md:flex-row md:gap-16">
     <div class="flex-1 text-center md:text-left">
       <p class="mb-5 font-mono text-xs uppercase tracking-[0.2em] text-accent">
         &lt; {about.profession} /&gt;
