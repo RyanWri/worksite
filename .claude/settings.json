@@ -2,23 +2,36 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "respectGitignore": true,
   "cleanupPeriodDays": 30,
-  "env": {
-    "NODE_ENV": "development"
-  },
   "permissions": {
     "allow": [
-      "Bash(npm *)",
-      "Bash(npm run dev)",
-      "Bash(npm run build)",
-      "Bash(npm run check)",
-      "Bash(git *)",
-      "Bash(npx *)",
+      "Bash(pnpm *)",
+      "Bash(npx prettier *)",
+      "Bash(npx eslint *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git checkout *)",
+      "Bash(git switch *)",
+      "Bash(git worktree *)",
+      "Bash(gh pr *)",
+      "Bash(gh issue *)",
       "Read",
       "Edit",
       "Write"
+    ],
+    "ask": [
+      "Bash(git push *)"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Read(./.env)",
+      "Read(./.env.*)"
     ]
   },
-  "model": "claude-sonnet-5",
+  "model": "sonnet",
   "enableAllProjectMcpServers": true,
   "hooks": {
     "PostToolUse": [
@@ -33,18 +46,6 @@
           }
         ]
       }
-    ],
-    "SessionStart": [
-      {
-        "matcher": "SessionStart",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "echo '{\"systemMessage\": \"🚀 SvelteKit + Tailwind + Vercel setup ready. Type \\'npm run dev\\' to start, or ask about Svelte components, Tailwind styling, or deployment.\"}'",
-            "timeout": 5
-          }
-        ]
-      }
     ]
   },
   "enabledPlugins": {
@@ -52,7 +53,5 @@
     "frontend-design@claude-plugins-official": true,
     "vercel@claude-plugins-official": true
   },
-  "spinnerTipsEnabled": true,
-  "syntaxHighlightingDisabled": false,
-  "effortLevel": "high"
+  "effortLevel": "medium"
 }

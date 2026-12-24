@@ -44,6 +44,8 @@ pnpm preview         # Preview production build locally
 
 # Code Quality
 pnpm check          # Type-check with Svelte and TypeScript
+pnpm lint           # ESLint
+pnpm format:check   # Prettier check
 pnpm check:watch    # Type-check in watch mode (auto-rerun on changes)
 ```
 
@@ -55,7 +57,6 @@ pnpm check:watch    # Type-check in watch mode (auto-rerun on changes)
 - `+page.svelte` = page component
 - `+page.server.js` = server-side data loading (runs server-side only)
 - `+layout.svelte` = shared layout wrapping child pages
-- `+server.js` = API endpoint handler
 - `+error.svelte` = error page
 
 ### Styling
@@ -79,20 +80,9 @@ Shared Svelte components live in `src/lib/components/`. Components receive props
 **Adding a New Page**:
 
 1. Create `src/routes/page-name/+page.svelte`
-2. If the page needs data, add `src/routes/page-name/+page.server.js` with a `load()` function
-3. If you need server-side data loading from an API, call `fetch('/api/endpoint')` in the `load()` function
+2. If it needs data, import the JSON from `src/lib/data/` in `src/routes/page-name/+page.server.js` and return it from `load()` (no API layer; `src/routes/api/` was removed)
 
-**Adding a New API Endpoint**:
-
-1. Create `src/routes/api/endpoint-name/+server.js`
-2. Export `GET` (or `POST`, etc.) function that returns `json(data)`
-3. Import data from `src/lib/data/*.json`
-
-**Adding a New Data File**:
-
-1. Create JSON file in `src/lib/data/`
-2. Create API endpoint in `src/routes/api/` to serve it
-3. Use `fetch('/api/...')` in page `load()` functions to retrieve
+**Adding a New Data File**: create the JSON in `src/lib/data/` and import it directly in the page's `+page.server.js`.
 
 ## Deployment
 
