@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 
 export function validate(schema, data, path = "$") {
   const types = Array.isArray(schema.type) ? schema.type : [schema.type];
@@ -88,6 +89,6 @@ function main() {
   console.log("all data files valid");
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   main();
 }

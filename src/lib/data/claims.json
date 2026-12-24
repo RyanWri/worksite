@@ -151,7 +151,7 @@
   },
   {
     "id": "bonterra-failure-rate-cut",
-    "text": "Cut failures 12% (definition of \"failure\" to be written in notes)",
+    "text": "Cut failures 12%",
     "kind": "metric",
     "source": "Owner statement, 2026-10-30 to 2026-11",
     "status": "verified",
