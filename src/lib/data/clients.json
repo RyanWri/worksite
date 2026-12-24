@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "bonterra",
+    "display_name": "Bonterra",
+    "name_approved": false,
+    "anonymized_descriptor": "A charity donations platform",
+    "period": "2026-07 to 2026-12",
+    "role": "Senior AI Data Engineer",
+    "stack": ["Snowflake", "dbt", "Dagster", "MongoDB", "PostgreSQL", "AWS"],
+    "claim_ids": ["bonterra-providers-migrated"],
+    "recommendation_id": null,
+    "skill_ids": []
+  }
+]

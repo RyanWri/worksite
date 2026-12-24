@@ -1,0 +1,192 @@
+[
+  {
+    "id": "bonterra-providers-migrated",
+    "text": "Migrated over 4 providers (including PayPal)",
+    "kind": "metric",
+    "source": "Owner statement, 2026-10-30",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Tikal group leader",
+    "notes": "Owner to confirm exact count; 'over 4' should be a precise number"
+  },
+  {
+    "id": "llm-logic-lab-reasoning-improvement",
+    "text": "40% improvement on complex reasoning tasks (LLM Logic Lab)",
+    "kind": "metric",
+    "source": "Current site and LinkedIn posts",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner must say whose system this came from."
+  },
+  {
+    "id": "api-infra-latency-cut",
+    "text": "60% latency cut",
+    "kind": "metric",
+    "source": "Current site and LinkedIn posts",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner must say whose system this came from."
+  },
+  {
+    "id": "api-infra-uptime",
+    "text": "99.99% uptime",
+    "kind": "metric",
+    "source": "Current site and LinkedIn posts",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner must say whose system this came from."
+  },
+  {
+    "id": "api-infra-daily-requests",
+    "text": "1.2 billion daily API requests (Scaling API Infrastructure)",
+    "kind": "metric",
+    "source": "Current site and LinkedIn posts",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner must say whose system this came from."
+  },
+  {
+    "id": "cloudyo-logo",
+    "text": "Cloudyo",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "rise-codes-logo",
+    "text": "Rise Codes",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "dna-logo",
+    "text": "DNA",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "wib-api-security-logo",
+    "text": "WIB API Security",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "headon-technologies-logo",
+    "text": "Headon Technologies",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "tsg-logo",
+    "text": "TSG",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "akamai-technologies-logo",
+    "text": "Akamai Technologies",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "rakuten-logo",
+    "text": "Rakuten",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+  },
+  {
+    "id": "bonterra-platform-built",
+    "text": "Architected and solely built a new data platform for a charity donations product.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-failure-rate-cut",
+    "text": "Cut failures 12% (definition of \"failure\" to be written in notes)",
+    "kind": "metric",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": "Definition of 'failure' and measurement period not yet specified by owner."
+  },
+  {
+    "id": "bonterra-snowflake-migration",
+    "text": "MongoDB and PostgreSQL migrated to Snowflake; dbt (medallion architecture) and Dagster.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-lineage-cleanup",
+    "text": "Removed dependency cycles, coupled processes, and untraced assets; full lineage; models cataloged by layer.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-iac",
+    "text": "Infrastructure as code and separation of concerns.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-ai-context",
+    "text": "AI context across git, Confluence, and Notion; built with Claude Code, spec-driven development, and Snowflake Cortex Code.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  }
+]
