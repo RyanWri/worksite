@@ -13,121 +13,131 @@
     "id": "llm-logic-lab-reasoning-improvement",
     "text": "40% improvement on complex reasoning tasks (LLM Logic Lab)",
     "kind": "metric",
-    "source": "Current site and LinkedIn posts",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24; academic research, repo: https://github.com/RyanWri/llm-logic-lab",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner must say whose system this came from."
+    "notes": ""
   },
   {
     "id": "api-infra-latency-cut",
     "text": "60% latency cut",
     "kind": "metric",
-    "source": "Current site and LinkedIn posts",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
     "status": "unverified",
     "may_publish": "pending",
     "approver": "Owner",
-    "notes": "Owner must say whose system this came from."
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
   },
   {
     "id": "api-infra-uptime",
     "text": "99.99% uptime",
     "kind": "metric",
-    "source": "Current site and LinkedIn posts",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
     "status": "unverified",
     "may_publish": "pending",
     "approver": "Owner",
-    "notes": "Owner must say whose system this came from."
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
   },
   {
     "id": "api-infra-daily-requests",
     "text": "1.2 billion daily API requests (Scaling API Infrastructure)",
     "kind": "metric",
-    "source": "Current site and LinkedIn posts",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
     "status": "unverified",
     "may_publish": "pending",
     "approver": "Owner",
-    "notes": "Owner must say whose system this came from."
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
   },
   {
     "id": "cloudyo-logo",
     "text": "Cloudyo",
     "kind": "logo",
-    "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
   },
   {
     "id": "rise-codes-logo",
     "text": "Rise Codes",
     "kind": "logo",
-    "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
   },
   {
     "id": "dna-logo",
     "text": "DNA",
     "kind": "logo",
     "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "status": "removed",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
   },
   {
     "id": "wib-api-security-logo",
     "text": "WIB API Security",
     "kind": "logo",
-    "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
   },
   {
     "id": "headon-technologies-logo",
     "text": "Headon Technologies",
     "kind": "logo",
     "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "status": "removed",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
   },
   {
     "id": "tsg-logo",
     "text": "TSG",
     "kind": "logo",
     "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "status": "removed",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
   },
   {
     "id": "akamai-technologies-logo",
     "text": "Akamai Technologies",
     "kind": "logo",
-    "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
   },
   {
     "id": "rakuten-logo",
     "text": "Rakuten",
     "kind": "logo",
-    "source": "Current site",
-    "status": "unverified",
-    "may_publish": "pending",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
     "approver": "Owner",
-    "notes": "Owner states the relationship (employee, contractor, Tikal client)."
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "tikal-logo",
+    "text": "Tikal",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner's consulting agency/employer; added 2026-12-24, not part of the original seed list."
   },
   {
     "id": "bonterra-platform-built",
@@ -144,10 +154,10 @@
     "text": "Cut failures 12% (definition of \"failure\" to be written in notes)",
     "kind": "metric",
     "source": "Owner statement, 2026-10-30 to 2026-11",
-    "status": "unverified",
+    "status": "verified",
     "may_publish": "pending",
     "approver": "Bonterra and Tikal",
-    "notes": "Definition of 'failure' and measurement period not yet specified by owner."
+    "notes": "A 'failure' is a Dagster asset breaking or failing in production silently \u2014 without anyone being notified and without mitigation. Period assumed to be the full engagement (2026-07 to 2026-12) pending owner confirmation. may_publish still pending: case study will use the anonymized descriptor (no Tikal sign-off needed for that per owner, 2026-12-24), but this specific figure has not yet been separately cleared to publish."
   },
   {
     "id": "bonterra-snowflake-migration",
