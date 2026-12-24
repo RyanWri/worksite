@@ -23,5 +23,10 @@
     "company": "Rakuten",
     "purpose": "Purpose C",
     "technologies": ["skill-icons:aws-dark"]
+  },
+  {
+    "company": "Tikal",
+    "purpose": "Purpose A",
+    "technologies": ["skill-icons:aws-dark"]
   }
 ]
