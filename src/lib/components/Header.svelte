@@ -1,18 +1,11 @@
 <script>
-  import { onMount } from "svelte";
   import Icon from "@iconify/svelte";
 
-  // Initialized from the DOM in onMount (set pre-paint by the app.html script).
-  let isDarkMode = true;
-
-  onMount(() => {
-    isDarkMode = document.documentElement.classList.contains("dark");
-  });
-
+  // The "dark" class on <html> is the only theme state. It is set before paint
+  // (app.html), so CSS picks the right logo and icon without waiting for JS.
   function toggleDarkMode() {
-    isDarkMode = !isDarkMode;
-    document.documentElement.classList.toggle("dark", isDarkMode);
-    localStorage.setItem("theme", isDarkMode ? "dark" : "light");
+    const dark = document.documentElement.classList.toggle("dark");
+    localStorage.setItem("theme", dark ? "dark" : "light");
   }
 </script>
 
@@ -25,11 +18,14 @@
       aria-label="Ran Wright Home"
     >
       <img
-        src={isDarkMode
-          ? "/images/brand_logo_white.svg"
-          : "/images/brand_logo.svg"}
+        src="/images/brand_logo.svg"
         alt=""
-        class="h-6 w-auto sm:h-7"
+        class="h-6 w-auto sm:h-7 dark:hidden"
+      />
+      <img
+        src="/images/brand_logo_white.svg"
+        alt=""
+        class="hidden h-6 w-auto sm:h-7 dark:block"
       />
       <span class="whitespace-nowrap">Ran Wright</span>
     </a>
@@ -40,10 +36,8 @@
       class="rounded-full p-2 text-muted transition-colors hover:bg-surface hover:text-fg focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
       aria-label="Toggle dark mode"
     >
-      <Icon
-        icon={isDarkMode ? "octicon:sun-24" : "octicon:moon-24"}
-        class="h-5 w-5"
-      />
+      <Icon icon="octicon:moon-24" class="h-5 w-5 dark:hidden" />
+      <Icon icon="octicon:sun-24" class="hidden h-5 w-5 dark:block" />
     </button>
   </nav>
 </header>

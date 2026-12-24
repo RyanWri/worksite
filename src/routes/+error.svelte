@@ -10,6 +10,10 @@
   }
 </script>
 
+<svelte:head>
+  <title>Page not found - Ran Wright</title>
+</svelte:head>
+
 <section
   class="container flex flex-col items-center justify-center py-24 text-center"
 >
