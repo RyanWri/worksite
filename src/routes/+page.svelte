@@ -80,16 +80,16 @@
   </div>
 </section>
 
-<!-- Trusted By -->
+<!-- Worked With -->
 {#if companies.length > 0}
   <section class="border-y border-border bg-surface py-10">
     <div class="container" use:reveal>
       <p
         class="mb-6 text-center font-mono text-xs uppercase tracking-[0.2em] text-muted"
       >
-        Trusted by teams at
+        Worked with
       </p>
-      <span class="sr-only">Trusted by: {companies.join(", ")}</span>
+      <span class="sr-only">Worked with: {companies.join(", ")}</span>
       <div
         class="group relative mx-auto max-w-4xl overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]"
         aria-hidden="true"
