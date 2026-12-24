@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Clients",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "slug",
+      "display_name",
+      "name_approved",
+      "anonymized_descriptor",
+      "period",
+      "role",
+      "stack",
+      "claim_ids",
+      "recommendation_id",
+      "skill_ids"
+    ],
+    "properties": {
+      "slug": { "type": "string" },
+      "display_name": { "type": "string" },
+      "name_approved": { "type": "boolean" },
+      "anonymized_descriptor": { "type": "string" },
+      "period": { "type": "string" },
+      "role": { "type": "string" },
+      "stack": { "type": "array", "items": { "type": "string" } },
+      "claim_ids": { "type": "array", "items": { "type": "string" } },
+      "recommendation_id": { "type": ["string", "null"] },
+      "skill_ids": { "type": "array", "items": { "type": "string" } }
+    },
+    "additionalProperties": false
+  }
+}

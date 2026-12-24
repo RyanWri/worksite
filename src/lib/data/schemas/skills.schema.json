@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Skills",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "label", "evidence_client_slugs"],
+    "properties": {
+      "id": { "type": "string" },
+      "label": { "type": "string" },
+      "evidence_client_slugs": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "offer": { "type": "string" }
+    },
+    "additionalProperties": false
+  }
+}

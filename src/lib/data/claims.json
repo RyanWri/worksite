@@ -1,0 +1,202 @@
+[
+  {
+    "id": "bonterra-providers-migrated",
+    "text": "Migrated over 4 providers (including PayPal)",
+    "kind": "metric",
+    "source": "Owner statement, 2026-10-30",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Tikal group leader",
+    "notes": "Owner to confirm exact count; 'over 4' should be a precise number"
+  },
+  {
+    "id": "llm-logic-lab-reasoning-improvement",
+    "text": "40% improvement on complex reasoning tasks (LLM Logic Lab)",
+    "kind": "metric",
+    "source": "Owner statement, 2026-12-24; academic research, repo: https://github.com/RyanWri/llm-logic-lab",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": ""
+  },
+  {
+    "id": "api-infra-latency-cut",
+    "text": "60% latency cut",
+    "kind": "metric",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
+  },
+  {
+    "id": "api-infra-uptime",
+    "text": "99.99% uptime",
+    "kind": "metric",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
+  },
+  {
+    "id": "api-infra-daily-requests",
+    "text": "1.2 billion daily API requests (Scaling API Infrastructure)",
+    "kind": "metric",
+    "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Owner",
+    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
+  },
+  {
+    "id": "cloudyo-logo",
+    "text": "Cloudyo",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "rise-codes-logo",
+    "text": "Rise Codes",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "dna-logo",
+    "text": "DNA",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "removed",
+    "may_publish": "no",
+    "approver": "Owner",
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
+  },
+  {
+    "id": "wib-api-security-logo",
+    "text": "WIB API Security",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "headon-technologies-logo",
+    "text": "Headon Technologies",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "removed",
+    "may_publish": "no",
+    "approver": "Owner",
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
+  },
+  {
+    "id": "tsg-logo",
+    "text": "TSG",
+    "kind": "logo",
+    "source": "Current site",
+    "status": "removed",
+    "may_publish": "no",
+    "approver": "Owner",
+    "notes": "Owner did not confirm this as a trusted relationship (2026-12-24); removed from consideration."
+  },
+  {
+    "id": "akamai-technologies-logo",
+    "text": "Akamai Technologies",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "rakuten-logo",
+    "text": "Rakuten",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner confirmed as a trusted relationship. Exact relationship type and display wording ('Worked with' vs 'Previously at') not yet specified; defaulting to 'Worked with'."
+  },
+  {
+    "id": "tikal-logo",
+    "text": "Tikal",
+    "kind": "logo",
+    "source": "Owner statement, 2026-12-24",
+    "status": "verified",
+    "may_publish": "yes",
+    "approver": "Owner",
+    "notes": "Owner's consulting agency/employer; added 2026-12-24, not part of the original seed list."
+  },
+  {
+    "id": "bonterra-platform-built",
+    "text": "Architected and solely built a new data platform for a charity donations product.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-failure-rate-cut",
+    "text": "Cut failures 12%",
+    "kind": "metric",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "verified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": "A 'failure' is a Dagster asset breaking or failing in production silently \u2014 without anyone being notified and without mitigation. Period assumed to be the full engagement (2026-07 to 2026-12) pending owner confirmation. may_publish still pending: case study will use the anonymized descriptor (no Tikal sign-off needed for that per owner, 2026-12-24), but this specific figure has not yet been separately cleared to publish."
+  },
+  {
+    "id": "bonterra-snowflake-migration",
+    "text": "MongoDB and PostgreSQL migrated to Snowflake; dbt (medallion architecture) and Dagster.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-lineage-cleanup",
+    "text": "Removed dependency cycles, coupled processes, and untraced assets; full lineage; models cataloged by layer.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-iac",
+    "text": "Infrastructure as code and separation of concerns.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  },
+  {
+    "id": "bonterra-ai-context",
+    "text": "AI context across git, Confluence, and Notion; built with Claude Code, spec-driven development, and Snowflake Cortex Code.",
+    "kind": "scope",
+    "source": "Owner statement, 2026-10-30 to 2026-11",
+    "status": "unverified",
+    "may_publish": "pending",
+    "approver": "Bonterra and Tikal",
+    "notes": ""
+  }
+]
