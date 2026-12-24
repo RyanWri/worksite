@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Writing",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["title", "platform", "url", "date"],
+    "properties": {
+      "title": { "type": "string" },
+      "platform": { "type": "string", "enum": ["Medium", "LinkedIn", "talk"] },
+      "url": { "type": "string" },
+      "date": { "type": "string" }
+    },
+    "additionalProperties": false
+  }
+}

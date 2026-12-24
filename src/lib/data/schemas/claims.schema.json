@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Claims",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "text",
+      "kind",
+      "source",
+      "status",
+      "may_publish",
+      "approver"
+    ],
+    "properties": {
+      "id": { "type": "string" },
+      "text": { "type": "string" },
+      "kind": {
+        "type": "string",
+        "enum": ["metric", "logo", "title", "quote", "date", "scope"]
+      },
+      "source": { "type": "string" },
+      "status": {
+        "type": "string",
+        "enum": ["verified", "unverified", "removed"]
+      },
+      "may_publish": { "type": "string", "enum": ["yes", "no", "pending"] },
+      "approver": { "type": "string" },
+      "notes": { "type": "string" }
+    },
+    "additionalProperties": false
+  }
+}

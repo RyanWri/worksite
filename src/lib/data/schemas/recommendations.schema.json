@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recommendations",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "quote",
+      "author",
+      "role",
+      "company",
+      "linkedin_url",
+      "verified"
+    ],
+    "properties": {
+      "id": { "type": "string" },
+      "quote": { "type": "string" },
+      "author": { "type": "string" },
+      "role": { "type": "string" },
+      "company": { "type": "string" },
+      "linkedin_url": { "type": "string" },
+      "verified": { "type": "boolean" }
+    },
+    "additionalProperties": false
+  }
+}
