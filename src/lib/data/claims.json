@@ -14,10 +14,10 @@
     "text": "40% improvement on complex reasoning tasks (LLM Logic Lab)",
     "kind": "metric",
     "source": "Owner statement, 2026-12-24; academic research, repo: https://github.com/RyanWri/llm-logic-lab",
-    "status": "verified",
-    "may_publish": "yes",
+    "status": "removed",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": ""
+    "notes": "Removed 2026-12-25 (#46): no published evidence in the repo, its conclusions document or the LinkedIn post."
   },
   {
     "id": "api-infra-latency-cut",
@@ -45,9 +45,9 @@
     "kind": "metric",
     "source": "Owner statement, 2026-12-24; from owner's own work at Maverick",
     "status": "unverified",
-    "may_publish": "pending",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": "Owner confirmed this is from their own role at Maverick but has not yet verified the exact figure."
+    "notes": "The LinkedIn post linked for this figure describes RevenueCat's system (ByteByteGo article), not Maverick. Card removed 2026-12-25 (#46) until the owner supplies evidence of their own work."
   },
   {
     "id": "cloudyo-logo",

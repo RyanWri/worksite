@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "respectGitignore": true,
-  "model": "sonnet",
+  "model": "claude-sonnet-5-6",
   "effortLevel": "medium",
   "cleanupPeriodDays": 30,
   "permissions": {
