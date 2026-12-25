@@ -117,3 +117,5 @@ This is a **personal** portfolio for Ran Wright — there is no separate company
 The site's purpose is lead generation and building professional authority: every page should reinforce one coherent story (who Ran is, proof of work, how to get in touch), not read as a stitched-together set of independent templates. When adding content, prefer real, verifiable material (actual projects, actual links) over placeholder text — placeholder content that ships to production (e.g. "Purpose A", fake contact info) actively undermines the site's purpose.
 
 Before calling a change done, review it from two more angles: as a prospective client (is it clear what Ran offers, is it believable, is contacting easy?) and as a sales operator (does it strengthen Ran's personal brand?).
+
+Every PR description ends with a score from 1 to 10 and one line of reasons. Judge: the issue's checks pass, the diff is minimal, no dead code or stale docs remain, and the client and sales views hold. A failing build, lint or data check caps the score at 7. Do not merge below 8.

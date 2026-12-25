@@ -18,6 +18,12 @@ What this does for a visitor or for sales.
 ## Done when
 - [ ] Up to 3 checks, each pass or fail
 
+## Minimal solution
+The smallest change that passes the checks. Reuse what the repo has before adding anything.
+
+## Packages and code rot
+New or upgraded packages (ask first; check the latest version with `pnpm view <name> version`), or "none". Code, data or docs this change makes dead, to delete in the same PR.
+
 ## Out of scope
 What not to touch.
 
