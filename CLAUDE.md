@@ -2,105 +2,28 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Project Overview
+## Project
 
-This is a **SvelteKit portfolio/business website** deployed on Vercel. It's a modern, responsive web application built with component-based architecture, styled with Tailwind CSS, and featuring dark mode support.
+Ran Wright's personal portfolio: SvelteKit (Svelte 4) and Tailwind, prerendered and deployed on Vercel (`adapter-vercel`, Node.js 24.x). Vercel builds a preview for each PR. Icons come from `@iconify/svelte`.
 
-## Tech Stack
+## Layout
 
-- **Framework**: SvelteKit (full-stack Svelte framework)
-- **Styling**: Tailwind CSS with dark mode (selector-based), PostCSS, autoprefixer
-- **Deployment**: Vercel (Node.js 24.x runtime via `@sveltejs/adapter-vercel`)
-- **Icons**: Iconify/svelte for icon rendering
-- **Animation**: Neoconfetti for confetti effects
-- **Database**: Vercel KV for caching/data storage
+- One route, `/`. Other pages return only as they serve lead generation (issue #31). There is no API layer.
+- Data is static JSON in `src/lib/data/`, imported in `+page.server.js` and returned from `load()`. A new page follows the same pattern.
+- The homepage reads `about.json` and `projects.json` (the "Worked with" list). `pnpm validate:data` checks the files that have a schema in `src/lib/data/schemas/`, which does not include those two.
+- Components: `Header.svelte`, `Footer.svelte`. Scroll reveal: `src/lib/actions/reveal.js`.
+- Dark mode: the `dark` class on `<html>`. Colors are CSS variables in `app.css`, named in `tailwind.config.cjs`.
 
-## Data Architecture
-
-The site uses a **JSON-based static data model**:
-
-1. **Data Source**: JSON files in `src/lib/data/`
-2. **Data Loading**: A page `.server.js` file imports the JSON directly and returns it from `load()`
-3. **Usage**: Data is passed to the page via the `load()` function return value
-
-**Example flow**: `src/lib/data/about.json` → `src/routes/+page.server.js` imports it → `src/routes/+page.svelte` uses `data.about`
-
-The site is currently being reduced to a single homepage (see issue #31). It has been trimmed to just `/`; other routes and the former `src/routes/api/*` endpoint layer were removed to shrink the bundle. Re-introduce pages only as the site is rebuilt toward its lead-generation mission.
-
-## Routes
-
-- `/` — personal homepage (hero, trusted-by, featured work, follow/CTA). Data: `about.json` + `projects.json`, imported directly in `+page.server.js`. Contact CTAs are `mailto:` links.
-
-## Common Commands
+## Commands
 
 ```bash
-# Development
-pnpm dev              # Start dev server (runs on http://localhost:5173)
-pnpm dev -- --open   # Start dev server and open in browser
-
-# Building
-pnpm build           # Build for production
-pnpm preview         # Preview production build locally
-
-# Code Quality
-pnpm check          # Type-check with Svelte and TypeScript
-pnpm lint           # ESLint
-pnpm format:check   # Prettier check
-pnpm check:watch    # Type-check in watch mode (auto-rerun on changes)
+pnpm dev            # http://localhost:5173
+pnpm build
+pnpm lint
+pnpm format:check
+pnpm validate:data
+pnpm check          # fails for now: svelte-check is not installed
 ```
-
-## Key Development Concepts
-
-### Routing (SvelteKit Conventions)
-
-- Files in `src/routes/` define URL paths
-- `+page.svelte` = page component
-- `+page.server.js` = server-side data loading (runs server-side only)
-- `+layout.svelte` = shared layout wrapping child pages
-- `+error.svelte` = error page
-
-### Styling
-
-- Tailwind CSS utility classes for styling
-- Dark mode via `darkMode: "selector"` (add `class="dark"` to element to enable)
-- Custom Tailwind config in `tailwind.config.cjs` with custom animations (wiggle)
-- PostCSS processes Tailwind before output
-
-### Components
-
-Shared Svelte components live in `src/lib/components/`. Components receive props for configuration and render reactively. Notable components:
-
-- `Header.svelte` - Navigation and branding
-- `Footer.svelte` - Footer links and info
-- `SkillsIconGrid.svelte` - Skills visualization
-- `Project.svelte` - Individual project display
-
-## Important Patterns
-
-**Adding a New Page**:
-
-1. Create `src/routes/page-name/+page.svelte`
-2. If it needs data, import the JSON from `src/lib/data/` in `src/routes/page-name/+page.server.js` and return it from `load()` (no API layer; `src/routes/api/` was removed)
-
-**Adding a New Data File**: create the JSON in `src/lib/data/` and import it directly in the page's `+page.server.js`.
-
-## Deployment
-
-Deployed on **Vercel** with these considerations:
-
-- Production build outputs to `.vercel` directory
-- `svelte.config.js` uses `@sveltejs/adapter-vercel` with Node.js 24.x runtime
-- Environment variables go in `.env.local` (git-ignored)
-- Vercel KV can be accessed via `@vercel/kv` package if needed
-
-## Type Checking
-
-Use `pnpm check` before committing. This runs:
-
-- `svelte-kit sync` - Generates types for routes
-- `svelte-check` - Type checks all Svelte components and TypeScript files
-
-Watch mode with `pnpm check:watch` is useful during development.
 
 ## Rules for Claude
 
