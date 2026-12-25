@@ -1,6 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "respectGitignore": true,
+  "model": "sonnet",
+  "effortLevel": "medium",
   "cleanupPeriodDays": 30,
   "permissions": {
     "allow": [
@@ -22,7 +24,10 @@
       "Write"
     ],
     "ask": [
-      "Bash(git push *)"
+      "Bash(git push *)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm dlx *)",
+      "Bash(gh pr merge*)"
     ],
     "deny": [
       "Bash(git push --force*)",
@@ -31,8 +36,6 @@
       "Read(./.env.*)"
     ]
   },
-  "model": "sonnet",
-  "enableAllProjectMcpServers": true,
   "hooks": {
     "PostToolUse": [
       {
@@ -40,7 +43,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "jq -r '.tool_input.file_path // .tool_response.filePath' | xargs -I {} sh -c 'case \"{}\" in *.svelte|*.ts|*.tsx|*.js|*.jsx|*.json|*.cjs) npx prettier --write \"{}\" >/dev/null 2>&1 ;; esac; true'",
+            "command": "jq -r '.tool_input.file_path // .tool_response.filePath' | { IFS= read -r f; case \"$f\" in *.svelte|*.ts|*.tsx|*.js|*.jsx|*.json|*.cjs) npx prettier --write \"$f\" >/dev/null 2>&1 ;; esac; true; }",
             "timeout": 10,
             "statusMessage": "Formatting with Prettier..."
           }
@@ -51,7 +54,6 @@
   "enabledPlugins": {
     "svelte-skills@svelte-skills-kit": true,
     "frontend-design@claude-plugins-official": true,
-    "vercel@claude-plugins-official": true
-  },
-  "effortLevel": "medium"
+    "vercel@claude-plugins-official": false
+  }
 }
