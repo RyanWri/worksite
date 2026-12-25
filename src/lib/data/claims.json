@@ -14,10 +14,10 @@
     "text": "40% improvement on complex reasoning tasks (LLM Logic Lab)",
     "kind": "metric",
     "source": "Owner statement, 2026-12-24; academic research, repo: https://github.com/RyanWri/llm-logic-lab",
-    "status": "verified",
-    "may_publish": "yes",
+    "status": "removed",
+    "may_publish": "no",
     "approver": "Owner",
-    "notes": ""
+    "notes": "Removed 2026-12-25 (#46): no published evidence in the repo, its conclusions document or the LinkedIn post."
   },
   {
     "id": "api-infra-latency-cut",
