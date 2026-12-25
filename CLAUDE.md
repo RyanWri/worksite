@@ -41,7 +41,7 @@ The site's purpose is lead generation and building professional authority: every
 
 Before calling a change done, review it from two more angles: as a prospective client (is it clear what Ran offers, is it believable, is contacting easy?) and as a sales operator (does it strengthen Ran's personal brand?).
 
-PR descriptions follow `.github/pull_request_template.md` (`gh pr create --body` skips it, so copy its headings). Keep each PR small enough for a person to review in one sitting.
+PR descriptions follow `.github/pull_request_template.md` (`gh pr create --body` skips it, so copy its headings). Keep each PR small enough for a person to review in one sitting. A PR that finishes an issue says `Closes #N`, so merging into `master` closes it; use `Part of #N` if work remains.
 
 Score each PR from 1 to 10: the issue's checks pass, the diff is minimal, no dead code or stale docs remain, and the client and sales views hold. A failing build, lint or data check caps the score at 6.
 
