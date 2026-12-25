@@ -41,4 +41,11 @@ The site's purpose is lead generation and building professional authority: every
 
 Before calling a change done, review it from two more angles: as a prospective client (is it clear what Ran offers, is it believable, is contacting easy?) and as a sales operator (does it strengthen Ran's personal brand?).
 
-Every PR description ends with a score from 1 to 10 and one line of reasons. Judge: the issue's checks pass, the diff is minimal, no dead code or stale docs remain, and the client and sales views hold. A failing build, lint or data check caps the score at 7. Do not merge below 8.
+PR descriptions follow `.github/pull_request_template.md` (`gh pr create --body` skips it, so copy its headings). Keep each PR small enough for a person to review in one sitting.
+
+Score each PR from 1 to 10: the issue's checks pass, the diff is minimal, no dead code or stale docs remain, and the client and sales views hold. A failing build, lint or data check caps the score at 6.
+
+- 6 or lower: fix before asking for review.
+- 7 or 8: a person reviews before merge.
+- 9 or 10: may later merge without review, once CI runs the checks and a separate reviewer gives the score. Until then a person reviews these too.
+- Changes to agent settings, permissions, CI or published claims always need a person.
