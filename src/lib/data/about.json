@@ -12,7 +12,7 @@
   "projects": [
     {
       "title": "LLM Logic Lab",
-      "description": "Led research on logical reasoning capabilities of Large Language Models, developing a framework that improved model performance by 40% in complex reasoning tasks.",
+      "description": "Built a Python framework that compares how LLMs such as Mistral and Qwen2 reason through questions.",
       "link": "https://www.linkedin.com/posts/ran-wright46_llm-airesearch-machinelearning-activity-7299307005310124032-Yoxy"
     },
     {
