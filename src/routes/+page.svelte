@@ -120,7 +120,7 @@
       01 · Featured Work
     </p>
     <h2 class="mb-10 text-2xl font-bold tracking-tight sm:text-3xl" use:reveal>
-      Selected projects
+      Selected work
     </h2>
     <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
       {#each about.projects as project}
